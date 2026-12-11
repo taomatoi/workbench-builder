@@ -6,6 +6,8 @@ Build a personal dashboard with AI. Quick setup starts with Today and Tasks. Add
 
 The dashboard uses the language of your setup request by default. Write in English for an English dashboard or in Chinese for a Chinese dashboard. You can also specify which language to use.
 
+Choose top navigation or a left sidebar, and pick a theme color or provide your own. Both can be changed later in Settings.
+
 ## Quick start
 
 1. [Download `workbench-builder.skill`](https://github.com/taomatoi/workbench-builder/releases/latest/download/workbench-builder.skill) and import it into an AI tool that supports custom skills. You can also open the file as a ZIP archive and give `workbench-builder/SKILL.md` to an AI tool that can read files and build web pages.
@@ -24,6 +26,8 @@ The skill package structure has been checked. Platform import and end-to-end set
 把今天要做的事和常看的记录放在一个页面。快速搭建默认包含「今日＋任务」，也可以一次加多个预设或自定义模块，比如课表和「宠物照护」。
 
 默认使用你发出搭建请求的语言。用英文发消息，工作台就用英文；用中文发消息，工作台就用中文。你也可以明确指定界面语言。
+
+导航可以选顶部横排或左侧竖排，主题可以选预设色或自定义颜色。搭好后，两项都能在设置里修改。
 
 ### 快速开始
 
